@@ -112,7 +112,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 10136923,
+    "downloads": 10092057,
     "license": "apache-2.0"
   },
   {
@@ -172,7 +172,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 8.5M downloads",
+    "description": "HuggingFace model with 8.4M downloads",
     "huggingface_id": "Qwen/Qwen3-0.6B",
     "supported_quants": [
       "Q2_K",
@@ -184,7 +184,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 8525104,
+    "downloads": 8377959,
     "license": "apache-2.0"
   },
   {
@@ -197,7 +197,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 6.8M downloads",
+    "description": "HuggingFace model with 6.9M downloads",
     "huggingface_id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -209,7 +209,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 6773262,
+    "downloads": 6925115,
     "license": "apache-2.0"
   },
   {
@@ -234,7 +234,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 6300367,
+    "downloads": 6298510,
     "license": "other"
   },
   {
@@ -303,7 +303,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 5784759,
+    "downloads": 5761688,
     "license": "mit"
   },
   {
@@ -325,7 +325,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 5677681,
+    "downloads": 5675526,
     "license": "apache-2.0"
   },
   {
@@ -361,7 +361,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 4.9M downloads",
+    "description": "HuggingFace model with 5.0M downloads",
     "huggingface_id": "unsloth/Qwen3.5-9B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -369,7 +369,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 4927731,
+    "downloads": 5033042,
     "license": "apache-2.0"
   },
   {
@@ -404,7 +404,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 4.8M downloads",
+    "description": "HuggingFace model with 4.9M downloads",
     "huggingface_id": "Qwen/Qwen2.5-7B-Instruct",
     "supported_quants": [
       "Q2_K",
@@ -416,7 +416,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 4818645,
+    "downloads": 4857555,
     "license": "apache-2.0"
   },
   {
@@ -441,33 +441,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 4677020,
+    "downloads": 4653257,
     "license": "apache-2.0"
-  },
-  {
-    "name": "Ornith 1.5 35B A3B GGUF",
-    "parameters_b": 35,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 4.5M downloads",
-    "huggingface_id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 4501353,
-    "license": "mit"
   },
   {
     "name": "Qwen4 35B A3B Uncensored Heretic v3 GGUF",
@@ -495,6 +470,31 @@
     "license": "apache-2.0"
   },
   {
+    "name": "Ornith 1.5 35B A3B GGUF",
+    "parameters_b": 35,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 4.5M downloads",
+    "huggingface_id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 4478487,
+    "license": "mit"
+  },
+  {
     "name": "Qwen4 35B A3B Unbound GGUF",
     "parameters_b": 35,
     "num_layers": 0,
@@ -517,6 +517,28 @@
     "license": "apache-2.0"
   },
   {
+    "name": "gemma 4 26B A4B it GGUF",
+    "parameters_b": 26,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Multimodal",
+      "Vision"
+    ],
+    "description": "HuggingFace model with 4.2M downloads",
+    "huggingface_id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "image-text-to-text",
+    "downloads": 4246118,
+    "license": "apache-2.0"
+  },
+  {
     "name": "gpt oss 20b",
     "parameters_b": 20,
     "num_layers": 24,
@@ -526,7 +548,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 4.3M downloads",
+    "description": "HuggingFace model with 4.1M downloads",
     "huggingface_id": "openai/gpt-oss-20b",
     "supported_quants": [
       "Q2_K",
@@ -538,29 +560,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 4295904,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "gemma 4 26B A4B it GGUF",
-    "parameters_b": 26,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Multimodal",
-      "Vision"
-    ],
-    "description": "HuggingFace model with 4.3M downloads",
-    "huggingface_id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "image-text-to-text",
-    "downloads": 4256180,
+    "downloads": 4135880,
     "license": "apache-2.0"
   },
   {
@@ -573,7 +573,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 4.2M downloads",
+    "description": "HuggingFace model with 4.1M downloads",
     "huggingface_id": "Qwen/Qwen3-8B",
     "supported_quants": [
       "Q2_K",
@@ -585,7 +585,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 4189675,
+    "downloads": 4111300,
     "license": "apache-2.0"
   },
   {
@@ -621,7 +621,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 3.7M downloads",
+    "description": "HuggingFace model with 3.6M downloads",
     "huggingface_id": "google/gemma-4-31B-it",
     "supported_quants": [
       "Q4_K_M",
@@ -629,7 +629,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3720598,
+    "downloads": 3615450,
     "license": "apache-2.0"
   },
   {
@@ -654,7 +654,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 3479221,
+    "downloads": 3457986,
     "license": "apache-2.0"
   },
   {
@@ -667,7 +667,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 3.4M downloads",
+    "description": "HuggingFace model with 3.3M downloads",
     "huggingface_id": "Qwen/Qwen3-32B",
     "supported_quants": [
       "Q2_K",
@@ -679,7 +679,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 3395618,
+    "downloads": 3330774,
     "license": "apache-2.0"
   },
   {
@@ -701,7 +701,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3304459,
+    "downloads": 3295138,
     "license": "apache-2.0"
   },
   {
@@ -715,7 +715,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 3.3M downloads",
+    "description": "HuggingFace model with 3.2M downloads",
     "huggingface_id": "Qwen/Qwen3.5-4B",
     "supported_quants": [
       "Q4_K_M",
@@ -723,7 +723,29 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3277180,
+    "downloads": 3243030,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen3.5 4B GGUF",
+    "parameters_b": 4,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Multimodal",
+      "Vision"
+    ],
+    "description": "HuggingFace model with 3.2M downloads",
+    "huggingface_id": "unsloth/Qwen3.5-4B-GGUF",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "image-text-to-text",
+    "downloads": 3199551,
     "license": "apache-2.0"
   },
   {
@@ -745,7 +767,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3180189,
+    "downloads": 3186419,
     "license": "apache-2.0"
   },
   {
@@ -774,6 +796,31 @@
     "license": "apache-2.0"
   },
   {
+    "name": "Qwen3 4B",
+    "parameters_b": 4,
+    "num_layers": 36,
+    "kv_heads": 8,
+    "head_dim": 80,
+    "max_context": 40960,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 3.1M downloads",
+    "huggingface_id": "Qwen/Qwen3-4B",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 3123824,
+    "license": "apache-2.0"
+  },
+  {
     "name": "parakeet tdt 0.6b v3",
     "parameters_b": 0.6,
     "num_layers": 0,
@@ -791,30 +838,8 @@
       "F16"
     ],
     "pipeline_tag": "automatic-speech-recognition",
-    "downloads": 3129042,
+    "downloads": 3070328,
     "license": "cc-by-4.0"
-  },
-  {
-    "name": "Qwen3.5 4B GGUF",
-    "parameters_b": 4,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Multimodal",
-      "Vision"
-    ],
-    "description": "HuggingFace model with 3.1M downloads",
-    "huggingface_id": "unsloth/Qwen3.5-4B-GGUF",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "image-text-to-text",
-    "downloads": 3114236,
-    "license": "apache-2.0"
   },
   {
     "name": "Llama 3.1 8B Instruct",
@@ -826,7 +851,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 3.1M downloads",
+    "description": "HuggingFace model with 3.0M downloads",
     "huggingface_id": "meta-llama/Llama-3.1-8B-Instruct",
     "supported_quants": [
       "Q2_K",
@@ -838,7 +863,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 3099333,
+    "downloads": 3035493,
     "license": "llama3.1"
   },
   {
@@ -860,32 +885,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3041425,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen3 4B",
-    "parameters_b": 4,
-    "num_layers": 36,
-    "kv_heads": 8,
-    "head_dim": 80,
-    "max_context": 40960,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 3.0M downloads",
-    "huggingface_id": "Qwen/Qwen3-4B",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 3040727,
+    "downloads": 3032574,
     "license": "apache-2.0"
   },
   {
@@ -907,7 +907,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3027755,
+    "downloads": 3018820,
     "license": "apache-2.0"
   },
   {
@@ -929,7 +929,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 3000113,
+    "downloads": 2999808,
     "license": "apache-2.0"
   },
   {
@@ -943,7 +943,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 3.0M downloads",
+    "description": "HuggingFace model with 2.9M downloads",
     "huggingface_id": "Qwen/Qwen3.8-27B",
     "supported_quants": [
       "Q4_K_M",
@@ -951,7 +951,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2970083,
+    "downloads": 2943032,
     "license": "apache-2.0"
   },
   {
@@ -972,32 +972,7 @@
       "F16"
     ],
     "pipeline_tag": "automatic-speech-recognition",
-    "downloads": 2932299,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen2.5 1.5B Instruct",
-    "parameters_b": 1.5,
-    "num_layers": 28,
-    "kv_heads": 2,
-    "head_dim": 128,
-    "max_context": 32768,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 2.9M downloads",
-    "huggingface_id": "Qwen/Qwen2.5-1.5B-Instruct",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 2905578,
+    "downloads": 2857824,
     "license": "apache-2.0"
   },
   {
@@ -1019,7 +994,32 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2843345,
+    "downloads": 2831406,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen2.5 1.5B Instruct",
+    "parameters_b": 1.5,
+    "num_layers": 28,
+    "kv_heads": 2,
+    "head_dim": 128,
+    "max_context": 32768,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 2.8M downloads",
+    "huggingface_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 2829344,
     "license": "apache-2.0"
   },
   {
@@ -1041,7 +1041,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2817443,
+    "downloads": 2798554,
     "license": "apache-2.0"
   },
   {
@@ -1055,7 +1055,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 2.7M downloads",
+    "description": "HuggingFace model with 2.8M downloads",
     "huggingface_id": "Qwen/Qwen3.5-9B",
     "supported_quants": [
       "Q4_K_M",
@@ -1063,7 +1063,28 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2740688,
+    "downloads": 2754082,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Flux 2 Klein 4B",
+    "parameters_b": 4,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Image Generation"
+    ],
+    "description": "HuggingFace model with 2.7M downloads",
+    "huggingface_id": "Comfy-Org/Flux-2-Klein-4B",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-to-image",
+    "downloads": 2710175,
     "license": "apache-2.0"
   },
   {
@@ -1077,7 +1098,7 @@
       "Multimodal",
       "Vision"
     ],
-    "description": "HuggingFace model with 2.7M downloads",
+    "description": "HuggingFace model with 2.6M downloads",
     "huggingface_id": "Qwen/Qwen3.6-35B-A3B",
     "supported_quants": [
       "Q4_K_M",
@@ -1085,28 +1106,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2685928,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Flux 2 Klein 4B",
-    "parameters_b": 4,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Image Generation"
-    ],
-    "description": "HuggingFace model with 2.6M downloads",
-    "huggingface_id": "Comfy-Org/Flux-2-Klein-4B",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-to-image",
-    "downloads": 2649030,
+    "downloads": 2635823,
     "license": "apache-2.0"
   },
   {
@@ -1128,7 +1128,32 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2554518,
+    "downloads": 2557033,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen3 1.7B",
+    "parameters_b": 1.7,
+    "num_layers": 28,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "max_context": 40960,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 2.6M downloads",
+    "huggingface_id": "Qwen/Qwen3-1.7B",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 2551486,
     "license": "apache-2.0"
   },
   {
@@ -1172,7 +1197,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2500486,
+    "downloads": 2523685,
     "license": "apache-2.0"
   },
   {
@@ -1194,7 +1219,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2474822,
+    "downloads": 2477248,
     "license": "apache-2.0"
   },
   {
@@ -1216,33 +1241,8 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2463963,
+    "downloads": 2475404,
     "license": ""
-  },
-  {
-    "name": "Qwen3 1.7B",
-    "parameters_b": 1.7,
-    "num_layers": 28,
-    "kv_heads": 8,
-    "head_dim": 128,
-    "max_context": 40960,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 2.5M downloads",
-    "huggingface_id": "Qwen/Qwen3-1.7B",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 2454795,
-    "license": "apache-2.0"
   },
   {
     "name": "Qwen4 35B A3B MLX 6bit",
@@ -1292,6 +1292,28 @@
     "license": "apache-2.0"
   },
   {
+    "name": "Qwen3.6 35B A3B GGUF",
+    "parameters_b": 35,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Multimodal",
+      "Vision"
+    ],
+    "description": "HuggingFace model with 2.4M downloads",
+    "huggingface_id": "unsloth/Qwen3.6-35B-A3B-GGUF",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "image-text-to-text",
+    "downloads": 2398717,
+    "license": "apache-2.0"
+  },
+  {
     "name": "Tiel Coder 35B A3B GGUF MTP",
     "parameters_b": 35,
     "num_layers": 0,
@@ -1310,7 +1332,7 @@
       "F16"
     ],
     "pipeline_tag": "image-text-to-text",
-    "downloads": 2407544,
+    "downloads": 2397394,
     "license": "mit"
   },
   {
@@ -1336,28 +1358,6 @@
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen3.6 35B A3B GGUF",
-    "parameters_b": 35,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Multimodal",
-      "Vision"
-    ],
-    "description": "HuggingFace model with 2.4M downloads",
-    "huggingface_id": "unsloth/Qwen3.6-35B-A3B-GGUF",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "image-text-to-text",
-    "downloads": 2383924,
-    "license": "apache-2.0"
-  },
-  {
     "name": "Qwen3.6 35B A3B NVFP4",
     "parameters_b": 35,
     "num_layers": 0,
@@ -1379,7 +1379,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 2372844,
+    "downloads": 2357251,
     "license": "apache-2.0"
   },
   {
@@ -1404,33 +1404,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 2196516,
+    "downloads": 2185149,
     "license": "mit"
-  },
-  {
-    "name": "Qwen3.8 27B Uncensored GGUF",
-    "parameters_b": 27,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 2.2M downloads",
-    "huggingface_id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 2170364,
-    "license": "apache-2.0"
   },
   {
     "name": "Swift 1.5 Qwen3.8 27B GSQ RCO GGUF",
@@ -1454,8 +1429,33 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 2167722,
+    "downloads": 2159180,
     "license": "other"
+  },
+  {
+    "name": "Qwen3.8 27B Uncensored GGUF",
+    "parameters_b": 27,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 2.2M downloads",
+    "huggingface_id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 2152226,
+    "license": "apache-2.0"
   },
   {
     "name": "LFM2.5 24B A2B Uncensored GGUF",
@@ -1467,7 +1467,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 2.0M downloads",
+    "description": "HuggingFace model with 2.1M downloads",
     "huggingface_id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -1479,7 +1479,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 2040895,
+    "downloads": 2051806,
     "license": "other"
   },
   {
@@ -1492,7 +1492,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 1.9M downloads",
+    "description": "HuggingFace model with 2.0M downloads",
     "huggingface_id": "Qwen/Qwen3-4B-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -1504,7 +1504,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1909904,
+    "downloads": 1957995,
     "license": "apache-2.0"
   },
   {
@@ -1517,7 +1517,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 1.9M downloads",
+    "description": "HuggingFace model with 1.8M downloads",
     "huggingface_id": "Qwen/Qwen2.5-3B-Instruct",
     "supported_quants": [
       "Q2_K",
@@ -1529,7 +1529,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1870291,
+    "downloads": 1821822,
     "license": "other"
   },
   {
@@ -1579,7 +1579,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1570792,
+    "downloads": 1607830,
     "license": "apache-2.0"
   },
   {
@@ -1592,7 +1592,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 1.5M downloads",
+    "description": "HuggingFace model with 1.6M downloads",
     "huggingface_id": "Qwen/Qwen3-8B-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -1604,32 +1604,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1526732,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen3 14B AWQ",
-    "parameters_b": 14,
-    "num_layers": 40,
-    "kv_heads": 8,
-    "head_dim": 128,
-    "max_context": 40960,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 1.5M downloads",
-    "huggingface_id": "Qwen/Qwen3-14B-AWQ",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1469180,
+    "downloads": 1553918,
     "license": "apache-2.0"
   },
   {
@@ -1654,7 +1629,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1466680,
+    "downloads": 1457729,
     "license": "apache-2.0"
   },
   {
@@ -1683,17 +1658,17 @@
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen3 4B Instruct 2507",
-    "parameters_b": 4,
-    "num_layers": 36,
+    "name": "Qwen3 14B AWQ",
+    "parameters_b": 14,
+    "num_layers": 40,
     "kv_heads": 8,
-    "head_dim": 80,
-    "max_context": 262144,
+    "head_dim": 128,
+    "max_context": 40960,
     "categories": [
       "Text Generation"
     ],
     "description": "HuggingFace model with 1.4M downloads",
-    "huggingface_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "huggingface_id": "Qwen/Qwen3-14B-AWQ",
     "supported_quants": [
       "Q2_K",
       "Q3_K_M",
@@ -1704,7 +1679,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1438467,
+    "downloads": 1443974,
     "license": "apache-2.0"
   },
   {
@@ -1729,29 +1704,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1430243,
+    "downloads": 1422759,
     "license": "mit"
-  },
-  {
-    "name": "Qwen3 TTS 12Hz 1.7B CustomVoice",
-    "parameters_b": 1.7,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text to Speech"
-    ],
-    "description": "HuggingFace model with 1.4M downloads",
-    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-to-speech",
-    "downloads": 1422203,
-    "license": "apache-2.0"
   },
   {
     "name": "Ornith 1.5 122B GGUF",
@@ -1775,8 +1729,29 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1420574,
+    "downloads": 1417607,
     "license": "mit"
+  },
+  {
+    "name": "Qwen3 TTS 12Hz 1.7B CustomVoice",
+    "parameters_b": 1.7,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text to Speech"
+    ],
+    "description": "HuggingFace model with 1.4M downloads",
+    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-to-speech",
+    "downloads": 1405907,
+    "license": "apache-2.0"
   },
   {
     "name": "MiniCPM5 2B",
@@ -1800,32 +1775,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1397986,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen3 4B Instruct 2507 FP8",
-    "parameters_b": 4,
-    "num_layers": 36,
-    "kv_heads": 8,
-    "head_dim": 80,
-    "max_context": 262144,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 1.4M downloads",
-    "huggingface_id": "Qwen/Qwen3-4B-Instruct-2507-FP8",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1383112,
+    "downloads": 1400488,
     "license": "apache-2.0"
   },
   {
@@ -1850,8 +1800,33 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1378191,
+    "downloads": 1395702,
     "license": "other"
+  },
+  {
+    "name": "Qwen3 4B Instruct 2507",
+    "parameters_b": 4,
+    "num_layers": 36,
+    "kv_heads": 8,
+    "head_dim": 80,
+    "max_context": 262144,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 1.4M downloads",
+    "huggingface_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 1389604,
+    "license": "apache-2.0"
   },
   {
     "name": "Qwen4 35B A3B GGUF",
@@ -1879,6 +1854,31 @@
     "license": "apache-2.0"
   },
   {
+    "name": "Qwen3 4B Instruct 2507 FP8",
+    "parameters_b": 4,
+    "num_layers": 36,
+    "kv_heads": 8,
+    "head_dim": 80,
+    "max_context": 262144,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 1.3M downloads",
+    "huggingface_id": "Qwen/Qwen3-4B-Instruct-2507-FP8",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 1345338,
+    "license": "apache-2.0"
+  },
+  {
     "name": "Ornith 1.0 35B GGUF",
     "parameters_b": 35,
     "num_layers": 0,
@@ -1900,7 +1900,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1335083,
+    "downloads": 1328214,
     "license": "mit"
   },
   {
@@ -1925,33 +1925,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1330604,
+    "downloads": 1321589,
     "license": "mit"
-  },
-  {
-    "name": "Llama 3.2 1B Instruct",
-    "parameters_b": 1,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 1.3M downloads",
-    "huggingface_id": "meta-llama/Llama-3.2-1B-Instruct",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1310374,
-    "license": "llama3.2"
   },
   {
     "name": "Wan2.2 TI2V 5B GGUF",
@@ -1963,7 +1938,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 1.2M downloads",
+    "description": "HuggingFace model with 1.3M downloads",
     "huggingface_id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -1971,8 +1946,33 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 1235533,
+    "downloads": 1257993,
     "license": "apache-2.0"
+  },
+  {
+    "name": "Llama 3.2 1B Instruct",
+    "parameters_b": 1,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 1.2M downloads",
+    "huggingface_id": "meta-llama/Llama-3.2-1B-Instruct",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 1243264,
+    "license": "llama3.2"
   },
   {
     "name": "Sharp Spark X2.5 4B GGUF",
@@ -1996,7 +1996,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1217038,
+    "downloads": 1213236,
     "license": "apache-2.0"
   },
   {
@@ -2021,7 +2021,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1193035,
+    "downloads": 1160397,
     "license": "apache-2.0"
   },
   {
@@ -2046,32 +2046,28 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1164796,
+    "downloads": 1157002,
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen3 Coder 30B A3B Instruct",
-    "parameters_b": 30,
-    "num_layers": 48,
-    "kv_heads": 4,
-    "head_dim": 64,
-    "max_context": 262144,
+    "name": "Qwen3 TTS 12Hz 0.6B Base",
+    "parameters_b": 0.6,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
     "categories": [
-      "Text Generation"
+      "Text to Speech"
     ],
-    "description": "HuggingFace model with 1.2M downloads",
-    "huggingface_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "description": "HuggingFace model with 1.1M downloads",
+    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
     "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
       "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
       "Q8_0",
       "F16"
     ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1161662,
+    "pipeline_tag": "text-to-speech",
+    "downloads": 1140273,
     "license": "apache-2.0"
   },
   {
@@ -2121,28 +2117,32 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1127459,
+    "downloads": 1131638,
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen3 TTS 12Hz 0.6B Base",
-    "parameters_b": 0.6,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
+    "name": "Qwen3 Coder 30B A3B Instruct",
+    "parameters_b": 30,
+    "num_layers": 48,
+    "kv_heads": 4,
+    "head_dim": 64,
+    "max_context": 262144,
     "categories": [
-      "Text to Speech"
+      "Text Generation"
     ],
     "description": "HuggingFace model with 1.1M downloads",
-    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "huggingface_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
     "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
       "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
       "Q8_0",
       "F16"
     ],
-    "pipeline_tag": "text-to-speech",
-    "downloads": 1122215,
+    "pipeline_tag": "text-generation",
+    "downloads": 1121390,
     "license": "apache-2.0"
   },
   {
@@ -2167,7 +2167,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1097955,
+    "downloads": 1082120,
     "license": "apache-2.0"
   },
   {
@@ -2192,53 +2192,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1071301,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Gemma 4 26B A4B NVFP4",
-    "parameters_b": 26,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 1.0M downloads",
-    "huggingface_id": "nvidia/Gemma-4-26B-A4B-NVFP4",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1023291,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "FLUX.2 klein 4b fp8",
-    "parameters_b": 4,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Image Generation"
-    ],
-    "description": "HuggingFace model with 1.0M downloads",
-    "huggingface_id": "black-forest-labs/FLUX.2-klein-4b-fp8",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "image-to-image",
-    "downloads": 1015666,
+    "downloads": 1074396,
     "license": "apache-2.0"
   },
   {
@@ -2263,57 +2217,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 1009643,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen3 8B Base",
-    "parameters_b": 8,
-    "num_layers": 36,
-    "kv_heads": 8,
-    "head_dim": 128,
-    "max_context": 32768,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 1.0M downloads",
-    "huggingface_id": "Qwen/Qwen3-8B-Base",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 1006432,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Ternary Bonsai 2 27B gguf",
-    "parameters_b": 27,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 993K downloads",
-    "huggingface_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 993306,
+    "downloads": 1039372,
     "license": "apache-2.0"
   },
   {
@@ -2326,7 +2230,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 987K downloads",
+    "description": "HuggingFace model with 1.0M downloads",
     "huggingface_id": "ggml-org/gpt-oss-120b-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -2338,21 +2242,42 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 987360,
+    "downloads": 1027905,
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen2.5 0.5B",
-    "parameters_b": 0.5,
-    "num_layers": 24,
-    "kv_heads": 2,
-    "head_dim": 64,
-    "max_context": 32768,
+    "name": "FLUX.2 klein 4b fp8",
+    "parameters_b": 4,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Image Generation"
+    ],
+    "description": "HuggingFace model with 1.0M downloads",
+    "huggingface_id": "black-forest-labs/FLUX.2-klein-4b-fp8",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "image-to-image",
+    "downloads": 1027438,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Gemma 4 26B A4B NVFP4",
+    "parameters_b": 26,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 981K downloads",
-    "huggingface_id": "Qwen/Qwen2.5-0.5B",
+    "description": "HuggingFace model with 988K downloads",
+    "huggingface_id": "nvidia/Gemma-4-26B-A4B-NVFP4",
     "supported_quants": [
       "Q2_K",
       "Q3_K_M",
@@ -2363,7 +2288,53 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 980803,
+    "downloads": 987926,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen3 TTS 12Hz 1.7B VoiceDesign",
+    "parameters_b": 1.7,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text to Speech"
+    ],
+    "description": "HuggingFace model with 979K downloads",
+    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-to-speech",
+    "downloads": 979338,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Ternary Bonsai 2 27B gguf",
+    "parameters_b": 27,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 976K downloads",
+    "huggingface_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 975767,
     "license": "apache-2.0"
   },
   {
@@ -2376,7 +2347,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 969K downloads",
+    "description": "HuggingFace model with 964K downloads",
     "huggingface_id": "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
     "supported_quants": [
       "Q2_K",
@@ -2388,29 +2359,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 968545,
+    "downloads": 963646,
     "license": "mit"
-  },
-  {
-    "name": "Qwen3 TTS 12Hz 1.7B VoiceDesign",
-    "parameters_b": 1.7,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text to Speech"
-    ],
-    "description": "HuggingFace model with 959K downloads",
-    "huggingface_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-to-speech",
-    "downloads": 958631,
-    "license": "apache-2.0"
   },
   {
     "name": "gpt oss 20b GGUF",
@@ -2422,7 +2372,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 920K downloads",
+    "description": "HuggingFace model with 946K downloads",
     "huggingface_id": "ggml-org/gpt-oss-20b-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -2434,7 +2384,32 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 919658,
+    "downloads": 946092,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen2.5 0.5B",
+    "parameters_b": 0.5,
+    "num_layers": 24,
+    "kv_heads": 2,
+    "head_dim": 64,
+    "max_context": 32768,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 944K downloads",
+    "huggingface_id": "Qwen/Qwen2.5-0.5B",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 943666,
     "license": "apache-2.0"
   },
   {
@@ -2459,7 +2434,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 907881,
+    "downloads": 907754,
     "license": "apache-2.0"
   },
   {
@@ -2472,7 +2447,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 906K downloads",
+    "description": "HuggingFace model with 904K downloads",
     "huggingface_id": "unsloth/LFM2.5-24B-A2B-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -2484,7 +2459,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 906185,
+    "downloads": 903674,
     "license": "other"
   },
   {
@@ -2497,7 +2472,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 904K downloads",
+    "description": "HuggingFace model with 903K downloads",
     "huggingface_id": "prism-ml/Bonsai-27B-mlx-1bit",
     "supported_quants": [
       "Q2_K",
@@ -2509,32 +2484,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 903616,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "Qwen3.8 4B Distill GGUF",
-    "parameters_b": 4,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 892K downloads",
-    "huggingface_id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 891829,
+    "downloads": 903310,
     "license": "apache-2.0"
   },
   {
@@ -2563,17 +2513,17 @@
     "license": "apache-2.0"
   },
   {
-    "name": "Qwen2.5 Coder 14B Instruct",
-    "parameters_b": 14,
-    "num_layers": 48,
-    "kv_heads": 8,
-    "head_dim": 128,
-    "max_context": 32768,
+    "name": "Qwen3.8 4B Distill GGUF",
+    "parameters_b": 4,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 882K downloads",
-    "huggingface_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "description": "HuggingFace model with 886K downloads",
+    "huggingface_id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
     "supported_quants": [
       "Q2_K",
       "Q3_K_M",
@@ -2584,7 +2534,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 881555,
+    "downloads": 885749,
     "license": "apache-2.0"
   },
   {
@@ -2597,7 +2547,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 877K downloads",
+    "description": "HuggingFace model with 882K downloads",
     "huggingface_id": "Comfy-Org/Flux-2-Klein-9B",
     "supported_quants": [
       "Q4_K_M",
@@ -2605,7 +2555,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-image",
-    "downloads": 877172,
+    "downloads": 881986,
     "license": "other"
   },
   {
@@ -2618,7 +2568,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 856K downloads",
+    "description": "HuggingFace model with 861K downloads",
     "huggingface_id": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -2630,7 +2580,32 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 856152,
+    "downloads": 861082,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Qwen2.5 Coder 14B Instruct",
+    "parameters_b": 14,
+    "num_layers": 48,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "max_context": 32768,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 844K downloads",
+    "huggingface_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 843769,
     "license": "apache-2.0"
   },
   {
@@ -2643,7 +2618,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 852K downloads",
+    "description": "HuggingFace model with 839K downloads",
     "huggingface_id": "Qwen/Qwen3-4B-Base",
     "supported_quants": [
       "Q2_K",
@@ -2655,7 +2630,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 852266,
+    "downloads": 838642,
     "license": "apache-2.0"
   },
   {
@@ -2668,7 +2643,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 825K downloads",
+    "description": "HuggingFace model with 822K downloads",
     "huggingface_id": "soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
     "supported_quants": [
       "Q2_K",
@@ -2680,7 +2655,7 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 824722,
+    "downloads": 822411,
     "license": "apache-2.0"
   },
   {
@@ -2718,7 +2693,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 793K downloads",
+    "description": "HuggingFace model with 794K downloads",
     "huggingface_id": "ornith-ai/Ornith-1.0-9B",
     "supported_quants": [
       "Q2_K",
@@ -2730,8 +2705,58 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 792610,
+    "downloads": 794440,
     "license": "mit"
+  },
+  {
+    "name": "NVIDIA Nemotron 3.5 Bolt E4B GGUF",
+    "parameters_b": 4,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 786K downloads",
+    "huggingface_id": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 786087,
+    "license": "other"
+  },
+  {
+    "name": "gemma 2 9b it AWQ INT4",
+    "parameters_b": 9,
+    "num_layers": 42,
+    "kv_heads": 8,
+    "head_dim": 224,
+    "max_context": 8192,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 776K downloads",
+    "huggingface_id": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 775799,
+    "license": "gemma"
   },
   {
     "name": "Qwen3 Coder 30B A3B Instruct FP8",
@@ -2743,7 +2768,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 788K downloads",
+    "description": "HuggingFace model with 774K downloads",
     "huggingface_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
     "supported_quants": [
       "Q2_K",
@@ -2755,7 +2780,32 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 788413,
+    "downloads": 774403,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Underdog Saluki 27B 1.0 MTP Abliterated GGUF",
+    "parameters_b": 27,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Text Generation"
+    ],
+    "description": "HuggingFace model with 774K downloads",
+    "huggingface_id": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+    "supported_quants": [
+      "Q2_K",
+      "Q3_K_M",
+      "Q4_K_M",
+      "Q5_K_M",
+      "Q6_K",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-generation",
+    "downloads": 773519,
     "license": "apache-2.0"
   },
   {
@@ -2768,7 +2818,7 @@
     "categories": [
       "Text Generation"
     ],
-    "description": "HuggingFace model with 785K downloads",
+    "description": "HuggingFace model with 771K downloads",
     "huggingface_id": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF",
     "supported_quants": [
       "Q2_K",
@@ -2780,58 +2830,8 @@
       "F16"
     ],
     "pipeline_tag": "text-generation",
-    "downloads": 785121,
+    "downloads": 771028,
     "license": "other"
-  },
-  {
-    "name": "Mistral 7B Instruct v0.2",
-    "parameters_b": 7,
-    "num_layers": 32,
-    "kv_heads": 8,
-    "head_dim": 128,
-    "max_context": 32768,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 782K downloads",
-    "huggingface_id": "mistralai/Mistral-7B-Instruct-v0.2",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 781845,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "gemma 2 9b it AWQ INT4",
-    "parameters_b": 9,
-    "num_layers": 42,
-    "kv_heads": 8,
-    "head_dim": 224,
-    "max_context": 8192,
-    "categories": [
-      "Text Generation"
-    ],
-    "description": "HuggingFace model with 780K downloads",
-    "huggingface_id": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
-    "supported_quants": [
-      "Q2_K",
-      "Q3_K_M",
-      "Q4_K_M",
-      "Q5_K_M",
-      "Q6_K",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-generation",
-    "downloads": 780113,
-    "license": "gemma"
   },
   {
     "name": "FLUX.2 klein 4B GGUF",
@@ -2843,7 +2843,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 733K downloads",
+    "description": "HuggingFace model with 747K downloads",
     "huggingface_id": "unsloth/FLUX.2-klein-4B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -2851,7 +2851,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 732982,
+    "downloads": 746702,
     "license": "apache-2.0"
   },
   {
@@ -2864,7 +2864,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 673K downloads",
+    "description": "HuggingFace model with 685K downloads",
     "huggingface_id": "black-forest-labs/FLUX.2-klein-4B",
     "supported_quants": [
       "Q4_K_M",
@@ -2872,7 +2872,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 673302,
+    "downloads": 685349,
     "license": "apache-2.0"
   },
   {
@@ -2885,7 +2885,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 641K downloads",
+    "description": "HuggingFace model with 645K downloads",
     "huggingface_id": "unsloth/FLUX.2-klein-9B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -2893,7 +2893,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 641487,
+    "downloads": 644626,
     "license": "other"
   },
   {
@@ -2906,7 +2906,7 @@
     "categories": [
       "Text to Speech"
     ],
-    "description": "HuggingFace model with 597K downloads",
+    "description": "HuggingFace model with 607K downloads",
     "huggingface_id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
     "supported_quants": [
       "Q4_K_M",
@@ -2914,7 +2914,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-speech",
-    "downloads": 596901,
+    "downloads": 606532,
     "license": "apache-2.0"
   },
   {
@@ -2927,7 +2927,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 574K downloads",
+    "description": "HuggingFace model with 565K downloads",
     "huggingface_id": "black-forest-labs/FLUX.2-klein-base-4B",
     "supported_quants": [
       "Q4_K_M",
@@ -2935,7 +2935,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 574213,
+    "downloads": 565454,
     "license": "apache-2.0"
   },
   {
@@ -2948,7 +2948,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 435K downloads",
+    "description": "HuggingFace model with 441K downloads",
     "huggingface_id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
     "supported_quants": [
       "Q4_K_M",
@@ -2956,7 +2956,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 435258,
+    "downloads": 440540,
     "license": "apache-2.0"
   },
   {
@@ -2969,7 +2969,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 407K downloads",
+    "description": "HuggingFace model with 413K downloads",
     "huggingface_id": "leejet/FLUX.2-klein-4B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -2977,7 +2977,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-image",
-    "downloads": 406794,
+    "downloads": 412947,
     "license": "apache-2.0"
   },
   {
@@ -2990,7 +2990,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 354K downloads",
+    "description": "HuggingFace model with 364K downloads",
     "huggingface_id": "QuantStack/Wan2.2-T2V-A14B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -2998,28 +2998,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 353511,
-    "license": "apache-2.0"
-  },
-  {
-    "name": "wan 1.3b gguf",
-    "parameters_b": 1.3,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Video Generation"
-    ],
-    "description": "HuggingFace model with 311K downloads",
-    "huggingface_id": "calcuis/wan-1.3b-gguf",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-to-video",
-    "downloads": 311306,
+    "downloads": 363500,
     "license": "apache-2.0"
   },
   {
@@ -3032,7 +3011,7 @@
     "categories": [
       "Audio Generation"
     ],
-    "description": "HuggingFace model with 299K downloads",
+    "description": "HuggingFace model with 316K downloads",
     "huggingface_id": "audio-cpp/Yue2-3B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -3040,8 +3019,29 @@
       "F16"
     ],
     "pipeline_tag": "text-to-audio",
-    "downloads": 298544,
+    "downloads": 316024,
     "license": "cc-by-nc-4.0"
+  },
+  {
+    "name": "wan 1.3b gguf",
+    "parameters_b": 1.3,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Video Generation"
+    ],
+    "description": "HuggingFace model with 293K downloads",
+    "huggingface_id": "calcuis/wan-1.3b-gguf",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-to-video",
+    "downloads": 293098,
+    "license": "apache-2.0"
   },
   {
     "name": "flux2 klein 4b mflux q4",
@@ -3053,7 +3053,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 254K downloads",
+    "description": "HuggingFace model with 265K downloads",
     "huggingface_id": "mflux-community/flux2-klein-4b-mflux-q4",
     "supported_quants": [
       "Q4_K_M",
@@ -3061,7 +3061,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 254078,
+    "downloads": 265477,
     "license": "apache-2.0"
   },
   {
@@ -3074,7 +3074,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 231K downloads",
+    "description": "HuggingFace model with 233K downloads",
     "huggingface_id": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
     "supported_quants": [
       "Q4_K_M",
@@ -3082,7 +3082,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 231169,
+    "downloads": 232734,
     "license": "apache-2.0"
   },
   {
@@ -3095,7 +3095,7 @@
     "categories": [
       "Image Generation"
     ],
-    "description": "HuggingFace model with 221K downloads",
+    "description": "HuggingFace model with 220K downloads",
     "huggingface_id": "unsloth/FLUX.2-klein-base-9B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -3103,7 +3103,7 @@
       "F16"
     ],
     "pipeline_tag": "image-to-image",
-    "downloads": 220748,
+    "downloads": 220487,
     "license": "other"
   },
   {
@@ -3124,7 +3124,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 200302,
+    "downloads": 199787,
     "license": "apache-2.0"
   },
   {
@@ -3145,7 +3145,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 198747,
+    "downloads": 199136,
     "license": "apache-2.0"
   },
   {
@@ -3158,7 +3158,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 186K downloads",
+    "description": "HuggingFace model with 187K downloads",
     "huggingface_id": "QuantStack/Wan2.2-S2V-14B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -3166,7 +3166,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 185842,
+    "downloads": 187448,
     "license": "apache-2.0"
   },
   {
@@ -3179,7 +3179,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 151K downloads",
+    "description": "HuggingFace model with 156K downloads",
     "huggingface_id": "PatiPix/FastWan2.2-TI2V-5B-GGUF",
     "supported_quants": [
       "Q4_K_M",
@@ -3187,7 +3187,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 151149,
+    "downloads": 156202,
     "license": "apache-2.0"
   },
   {
@@ -3200,7 +3200,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 148K downloads",
+    "description": "HuggingFace model with 146K downloads",
     "huggingface_id": "Wan-AI/Wan2.1-T2V-1.3B",
     "supported_quants": [
       "Q4_K_M",
@@ -3208,7 +3208,28 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 148078,
+    "downloads": 145858,
+    "license": "apache-2.0"
+  },
+  {
+    "name": "Wan2.2 VACE Fun A14B",
+    "parameters_b": 14,
+    "num_layers": 0,
+    "kv_heads": 0,
+    "head_dim": 0,
+    "max_context": 0,
+    "categories": [
+      "Video Generation"
+    ],
+    "description": "HuggingFace model with 129K downloads",
+    "huggingface_id": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
+    "supported_quants": [
+      "Q4_K_M",
+      "Q8_0",
+      "F16"
+    ],
+    "pipeline_tag": "text-to-video",
+    "downloads": 128661,
     "license": "apache-2.0"
   },
   {
@@ -3233,27 +3254,6 @@
     "license": "cc-by-nc-sa-4.0"
   },
   {
-    "name": "Wan2.2 VACE Fun A14B",
-    "parameters_b": 14,
-    "num_layers": 0,
-    "kv_heads": 0,
-    "head_dim": 0,
-    "max_context": 0,
-    "categories": [
-      "Video Generation"
-    ],
-    "description": "HuggingFace model with 126K downloads",
-    "huggingface_id": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
-    "supported_quants": [
-      "Q4_K_M",
-      "Q8_0",
-      "F16"
-    ],
-    "pipeline_tag": "text-to-video",
-    "downloads": 125572,
-    "license": "apache-2.0"
-  },
-  {
     "name": "FastWan2.2 TI2V 5B FullAttn Diffusers",
     "parameters_b": 5,
     "num_layers": 0,
@@ -3263,7 +3263,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 125K downloads",
+    "description": "HuggingFace model with 126K downloads",
     "huggingface_id": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
     "supported_quants": [
       "Q4_K_M",
@@ -3271,7 +3271,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 125185,
+    "downloads": 126031,
     "license": "apache-2.0"
   },
   {
@@ -3284,7 +3284,7 @@
     "categories": [
       "Video Generation"
     ],
-    "description": "HuggingFace model with 125K downloads",
+    "description": "HuggingFace model with 126K downloads",
     "huggingface_id": "Wan-AI/Wan2.1-T2V-14B-Diffusers",
     "supported_quants": [
       "Q4_K_M",
@@ -3292,7 +3292,7 @@
       "F16"
     ],
     "pipeline_tag": "text-to-video",
-    "downloads": 125073,
+    "downloads": 125684,
     "license": "apache-2.0"
   }
 ]
